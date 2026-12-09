@@ -265,6 +265,7 @@ const D=[
 {id:"pancake",img:"img/pancake.png",h:"葱饼",p:1.8,n:["Scallion pancake","葱油饼"],d:["Flaky, golden and full of spring onion","层层酥脆，葱香四溢"]},
 {id:"mantou",img:"img/mantou.png",h:"馒头",p:1.2,n:["Mantou","馒头"],d:["Plain steamed bun, soft and filling","白面馒头，松软管饱"]},
 {id:"soy",img:"img/soymilk.png",h:"豆浆",p:1.5,n:["Fresh soy milk","现磨豆浆"],d:["Warm drink, lightly sweet or unsweetened","温热饮品，微甜或无糖"]},
+{id:"youtiao",img:"img/youtiao.png",h:"油条",p:1.8,n:["Youtiao","油条"],d:["Golden fried dough sticks, best dipped in soy milk","金黄酥脆，蘸豆浆最香"]},
 {id:"sp",img:"img/shengjian.png",h:"生煎",p:3.5,n:["Shengjian bao · Shanghai","生煎包 · 上海"],d:["Pan-fried pork buns with a crispy golden base","底部金黄焦脆的生煎包"]}];
 const NEXT=[["Century egg congee","皮蛋瘦肉粥","Guangzhou","广州","img/congee.png"],["Roast duck wrap","烤鸭卷","Beijing","北京","img/duckwrap.png"],["Wonton soup","鲜肉馄饨","Shanghai","上海","img/wonton.png"],["Hong Kong breakfast noodles","港式早餐面","Hong Kong","香港","img/noodles.png"],["Pan-fried dumplings","锅贴","Northern China","北方","img/guotie.png"]];
 const pic=(d,c)=>d.img?`<img class="pic ${c||""}" src="${d.img}" alt="${esc(dn(d))}" loading="lazy">`:`<div class="han ${c||""}">${d.h}</div>`;
@@ -276,7 +277,7 @@ const FAQ=[
 [["How do I pay?","怎么付款？"],["In the app when you order. Weekly plans are charged once a week, minus any days you skip.","下单时在 App 内付款。周套餐每周结算一次，跳过的天数自动扣除。"]]];
 const DAYS=[["Mon","周一"],["Tue","周二"],["Wed","周三"],["Thu","周四"],["Fri","周五"]];
 let L="en";try{L=localStorage.getItem("bm-lang")||"en"}catch(e){}
-const S={q:{baozi:1,shaomai:1,pancake:0,mantou:0,soy:1,sp:0},plan:"week",days:[0,1,2,3,4],done:false,skip:[],code:""};
+const S={q:{baozi:1,shaomai:1,pancake:0,mantou:0,soy:1,youtiao:1,sp:0},plan:"week",days:[0,1,2,3,4],done:false,skip:[],code:""};
 let O={text:{en:{},zh:{}},dish:{},style:{}},ED=false,ART=null,SNAP=null;
 const li=()=>L==="en"?0:1,t=k=>{const o=O.text[L];return o&&o[k]!=null?o[k]:T[k][li()]},gbp=v=>"£"+v.toFixed(2);
 const od=(d,f)=>{const o=O.dish[d.id];return o&&o[L]&&o[L][f]!=null?o[L][f]:null};
@@ -286,8 +287,8 @@ const $=id=>document.getElementById(id);
 const te=k=>esc(t(k));
 function text(){document.documentElement.lang=L==="en"?"en":"zh";document.querySelectorAll("[data-i]").forEach(el=>{el.textContent=t(el.dataset.i)});$("l-en").setAttribute("aria-pressed",L==="en");$("l-zh").setAttribute("aria-pressed",L!=="en")}
 function menu(){
-  $("core").innerHTML=D.slice(0,5).map(d=>`<div class="dish">${pic(d)}<div><h3 data-e="${d.id}:n">${esc(dn(d))}</h3><p data-e="${d.id}:d">${esc(dd(d))}</p></div><div class="price" data-e="${d.id}:p">${gbp(dp(d))}</div></div>`).join("");
-  const s=D[5];
+  $("core").innerHTML=D.slice(0,6).map(d=>`<div class="dish">${pic(d)}<div><h3 data-e="${d.id}:n">${esc(dn(d))}</h3><p data-e="${d.id}:d">${esc(dd(d))}</p></div><div class="price" data-e="${d.id}:p">${gbp(dp(d))}</div></div>`).join("");
+  const s=D[6];
   $("special").innerHTML=`<span class="tag" data-i="sp_tag">${te("sp_tag")}</span>${pic(s,"big")}<h3 style="font-size:24px" data-e="${s.id}:n">${esc(dn(s))}</h3><p><span data-e="${s.id}:d">${esc(dd(s))}</span> · <b data-e="${s.id}:p">${gbp(dp(s))}</b></p><p data-i="sp_p">${te("sp_p")}</p><p class="label" style="margin-top:16px" data-i="next_t">${te("next_t")}</p><ul class="next">${NEXT.map(n=>`<li><span class="nm"><img src="${n[4]}" alt="" loading="lazy">${esc(L==="en"?n[0]:n[1])}</span><span>${esc(L==="en"?n[2]:n[3])}</span></li>`).join("")}</ul>`;
   $("faqs").innerHTML=FAQ.map((f,i)=>`<details${i===0?" open":""}><summary>${esc(f[0][li()])}</summary><p>${esc(f[1][li()])}</p></details>`).join("");
 }
