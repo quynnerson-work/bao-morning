@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bao Morning</title>
+<meta name="description" content="Bao Morning: hometown Chinese breakfast for Warwick students. Order the night before, pick up warm on campus.">
+<link rel="icon" href="bao-maroon.svg" type="image/svg+xml">
+<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Reenie+Beanie&family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--sans:"Helvetica Now Display","Helvetica Neue",Helvetica,Arial,sans-serif;--maroon:#5F0000;--cream:#FFF5D9;--num:30px;--title:68px;--fs:16px;--bg:var(--cream);--ink:var(--maroon);--soft:var(--cream);--line:var(--maroon);--muted:var(--maroon);--chili:var(--maroon);--gold:var(--cream)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+section{scroll-margin-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:var(--fs)/1.55 var(--sans);overflow-x:clip}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.script{font-family:'Reenie Beanie','Ma Shan Zheng',cursive;font-weight:400;font-size:clamp(36px,5.5vw,var(--title));line-height:1;margin:0 0 28px;text-align:center}
+.lead{margin-left:auto;margin-right:auto;text-align:center}
+section.band:not(.hero):not(.close)::after{content:"";display:block;width:44px;height:26px;margin:44px auto 0;background:url(bao-maroon.svg) center/contain no-repeat}
+section.story::after{background-image:url(bao-cream.svg)!important}
+#faq::after{display:none!important}
+.pic{width:72px;height:64px;object-fit:contain;display:block}
+.pic.big{width:min(240px,70%);height:auto;margin:6px 0 12px}
+.row .pic{width:56px;height:48px}
+.nm{display:flex;align-items:center;gap:12px}.nm img{width:44px;height:38px;object-fit:contain}
+.sit{display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;align-items:start}.sit img{width:72px;height:60px;object-fit:contain}
+:lang(zh) .script{font-family:'Ma Shan Zheng','Reenie Beanie',cursive;font-size:clamp(32px,4vw,44px);line-height:1.3}
+h3{font-size:20px;margin:0 0 6px;line-height:1.25}
+p{margin:0 0 12px}
+.lead{font-size:17px;max-width:62ch;color:var(--muted)}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--maroon);z-index:30}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--maroon);color:var(--cream);padding:10px max(5vw,16px,env(safe-area-inset-right,0px)) 10px max(5vw,16px,env(safe-area-inset-left,0px))}
+.nav{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.logo{display:flex;align-items:center}.logo img{height:44px;width:auto;display:block}
+.links{display:flex;gap:18px;flex:1;flex-wrap:wrap}
+.links a{color:var(--cream);text-decoration:none;font-size:15px;opacity:.85}
+.links a:hover{opacity:1;text-decoration:underline}
+.lang{display:flex;border:1px solid var(--cream);border-radius:99px;overflow:hidden}
+.lang button{background:none;border:0;color:var(--cream);font:500 14px var(--sans);padding:7px 12px;cursor:pointer;min-height:36px}
+.lang button[aria-pressed=true]{background:var(--cream);color:var(--maroon)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:99px;border:0;font:700 16px var(--sans);cursor:pointer;text-decoration:none;white-space:nowrap}
+.btn.cream{background:var(--cream);color:var(--maroon)}
+.btn.maroon{background:var(--maroon);color:var(--cream)}
+.btn.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
+.btn:hover{filter:brightness(1.08)}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid currentColor;outline-offset:2px}
+.hero{background:var(--maroon);color:var(--cream)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(38px,5vw,60px);line-height:1.05;letter-spacing:-.02em;margin:0 0 18px;font-weight:700}
+.hero p{font-size:18px;max-width:46ch;opacity:.9}
+.hero .meta{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+.chip{border:1px solid var(--cream);border-radius:99px;padding:6px 14px;font-size:14px;white-space:nowrap}
+.photo{border-radius:22px;overflow:hidden;aspect-ratio:4/3;background:var(--maroon)}.photo img{width:100%;height:100%;object-fit:cover;display:block}.sgrid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:44px;align-items:center}.sitems{display:grid;gap:20px;margin-top:18px}.close img{display:block;margin:0 auto 18px}footer img{height:40px;width:auto;display:block}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.steam{fill:none;stroke:var(--cream);stroke-width:5;stroke-linecap:round;opacity:.0;animation:rise 4s ease-in-out infinite}
+.steam:nth-of-type(2){animation-delay:1.3s}.steam:nth-of-type(3){animation-delay:2.6s}
+@keyframes rise{0%{opacity:0;transform:translateY(20px)}40%{opacity:.55}100%{opacity:0;transform:translateY(-40px)}}
+@media(prefers-reduced-motion:reduce){.steam{animation:none;opacity:.45}}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;counter-reset:s}
+.step{border-top:2px solid var(--ink);padding-top:18px}
+.num{display:inline-grid;place-items:center;width:var(--num);height:var(--num);border-radius:50%;background:var(--maroon);color:var(--cream);font-weight:700;font-size:calc(var(--num)*.45);margin-bottom:12px}
+.menu{background:var(--soft)}
+.mgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:36px;align-items:start}
+.dish{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:16px;align-items:center;padding:16px 0;border-bottom:1px dashed var(--line)}
+.han{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--bg);border:1.5px solid var(--line);font:700 22px 'Noto Serif SC',serif;color:var(--chili)}
+.dish h3{font-size:18px;margin:0}
+.dish p{margin:2px 0 0;font-size:15px;color:var(--muted)}
+.price{font-weight:700;font-size:18px;white-space:nowrap}
+.special{background:var(--maroon);color:var(--cream);border-radius:18px;padding:26px}
+.special .han{width:96px;height:96px;font-size:30px;background:var(--cream);border:0;margin-bottom:14px}
+.special p{opacity:.9}
+.tag{display:inline-block;background:var(--cream);color:var(--maroon);font-weight:600;font-size:13px;border-radius:99px;padding:3px 12px;margin-bottom:12px}
+.next{list-style:none;padding:0;margin:14px 0 0;border-top:1px solid var(--cream)}
+.next li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--cream);font-size:15px}
+.ogrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;align-items:start}
+.panel{background:var(--soft);border:1px solid var(--line);border-radius:18px;padding:22px}
+.row{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 0;border-bottom:1px dashed var(--line)}
+.row .han{width:48px;height:48px;font-size:17px}
+.row b{display:block;font-size:16px}
+.row small{color:var(--muted);font-size:14px}
+.qty{display:flex;align-items:center;gap:6px}
+.qty button{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);font:700 20px var(--sans);cursor:pointer}
+.qty span{width:22px;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:18px}
+.seg button,.days button{min-height:46px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px var(--sans);cursor:pointer;padding:6px 10px}
+.seg button[aria-pressed=true],.days button[aria-pressed=true]{background:var(--maroon);border-color:var(--maroon);color:var(--cream)}
+.days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:8px 0 18px}
+.label{font-weight:600;font-size:15px;margin:0 0 6px}
+.sum{position:sticky;top:calc(env(safe-area-inset-top,0px) + 76px)}
+.sum dl{display:grid;grid-template-columns:1fr auto;gap:8px 12px;margin:0 0 16px}
+.sum dd{margin:0;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sum .tot{font-size:22px;font-weight:700;border-top:1.5px solid var(--ink);padding-top:10px}
+.sum .btn{width:100%}
+.ticket{border:2px dashed #5F0000;border-radius:16px;padding:20px;text-align:center;background:#FFF5D9;color:#5F0000}.ticket .note{color:#5F0000}.ticket .skips button.off{color:#5F0000}.ticket .logo-m{height:40px;width:auto;margin:0 auto 8px;display:block}
+.code{font:700 34px var(--sans);letter-spacing:.06em;color:var(--chili);margin:6px 0}
+.skips{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:12px 0}
+.skips button{min-height:40px;padding:0 14px;border-radius:99px;border:1.5px solid var(--maroon);background:var(--maroon);color:var(--cream);font:500 14px var(--sans);cursor:pointer}
+.skips button.off{background:transparent;color:var(--ink);text-decoration:line-through;opacity:.7}
+.note{font-size:14px;color:var(--muted)}
+.story{background:var(--maroon);color:var(--cream)}
+.sgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.story .big{font-size:clamp(26px,3vw,34px);line-height:1.2;font-weight:600;letter-spacing:-.01em;grid-column:1/-1;max-width:30ch;margin-bottom:6px}
+.story p{opacity:.9}
+.pgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:40px;align-items:start}
+.where{background:var(--soft);border-radius:18px;padding:24px;border:1px solid var(--line)}
+.where dt{font-size:14px;color:var(--muted)}
+.where dd{margin:0 0 14px;font-size:19px;font-weight:700}
+details{border-bottom:1px dashed var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:600;font-size:17px;list-style-position:outside}
+details p{margin:10px 0 0;color:var(--muted)}
+.close{background:var(--maroon);color:var(--cream);text-align:center}
+.close h2{font-size:clamp(34px,4.5vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 22px;font-weight:700}
+footer{background:var(--maroon);color:var(--cream);font-size:15px;border-top:1px solid var(--cream)}footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 32px}footer a{color:var(--cream);text-decoration:none}footer a:hover{text-decoration:underline}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;opacity:.85}
+.menu-btn{display:none;background:none;border:1px solid var(--cream);color:var(--cream);border-radius:10px;width:44px;height:40px;align-items:center;justify-content:center;cursor:pointer}
+.hero .wrap{grid-template-areas:"t p" "c p"}
+.htext{grid-area:t;align-self:end}
+.hctl{grid-area:c;align-self:start}
+.hero .photo{grid-area:p}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--maroon);color:var(--cream);border-top:1px solid var(--cream);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.mbar b{font-size:20px;white-space:nowrap}
+.mbar small{display:block;font-size:13px}
+.mbar .btn{min-height:44px;padding:0 18px}
+.mbar[hidden]{display:none!important}
+.editbtn{position:fixed;left:max(16px,env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;background:var(--cream);color:var(--maroon);border:1.5px solid var(--maroon);border-radius:99px;min-height:44px;padding:0 18px;font:700 15px var(--sans);cursor:pointer}
+.editbar{position:fixed;left:0;right:0;bottom:0;z-index:41;background:var(--maroon);color:var(--cream);border-top:2px solid var(--cream);padding:12px max(16px,env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;font-size:14px}
+.editbar[hidden],.editbtn[hidden]{display:none!important}
+.editbar label{display:flex;align-items:center;gap:8px;white-space:nowrap}
+.editbar input[type=range]{accent-color:var(--cream);width:110px}
+.editbar .btn{min-height:40px;padding:0 18px;font-size:15px}
+.editbar .hint{flex-basis:100%}
+.editing [contenteditable=true]{outline:1.5px dashed currentColor;outline-offset:3px;cursor:text}
+.editing .mbar{display:none!important}
+@media(min-width:861px){.mbar{display:none!important}}
+@media(max-width:860px){.mgrid,.ogrid,.pgrid,.sgrid2{grid-template-columns:minmax(0,1fr)}.sum{position:static}.menu-btn{display:inline-flex;order:3}.lang{margin-left:auto;order:2}.links{display:none;order:5;flex-basis:100%;flex-direction:column;gap:0;padding-bottom:6px}header.open .links{display:flex}.links a{padding:13px 0;border-top:1px solid var(--cream);font-size:17px;opacity:1}.sgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.hero .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "p" "c";gap:22px}.hero h1{margin-bottom:12px}.hero p{font-size:17px;margin:0}.hero .meta{margin:0 0 18px}.hctl .btn{flex:1}.band{padding-block:44px}.steps{gap:22px}.step{display:grid;grid-template-columns:var(--num) minmax(0,1fr);column-gap:16px;padding-top:16px}.step .num{grid-row:span 2;margin:0}.panel{padding:16px}.photo{border-radius:16px}.steps{grid-template-columns:minmax(0,1fr)}.nav .btn{display:none}.dish{grid-template-columns:60px minmax(0,1fr) auto}.dish .han{width:52px;height:52px;font-size:18px}.dish .pic{width:60px;height:54px}}
+</style>
+
+<header><nav class="nav">
+  <a class="logo" href="#top"><img src="logo-cream.svg" alt="Bao Morning" width="82" height="44"></a>
+  <div class="links" id="nav-links"><a href="#how" data-i="nav_how"></a><a href="#menu" data-i="nav_menu"></a><a href="#order" data-i="nav_order"></a><a href="#story" data-i="nav_story"></a><a href="#faq" data-i="nav_faq"></a></div>
+  <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true"><path d="M1 2h20M1 8h20M1 14h20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  <div class="lang" role="group" aria-label="Language"><button id="l-en" aria-pressed="true">EN</button><button id="l-zh" aria-pressed="false">中文</button></div>
+  <a class="btn cream" href="#order" data-i="cta_order" style="min-height:40px"></a>
+</nav></header>
+
+<section class="hero band" id="top"><div class="wrap">
+  <div class="htext">
+    <h1 data-i="hero_t"></h1>
+    <p data-i="hero_p"></p>
+  </div>
+  <div class="hctl">
+    <div class="meta"><span class="chip" data-i="chip1"></span><span class="chip" data-i="chip2"></span><span class="chip" data-i="chip3"></span></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn cream" href="#order" data-i="cta_order"></a><a class="btn ghost" href="#how" data-i="hero_how"></a></div>
+  </div>
+  <div class="photo"><img src="bao.jpg" alt="Hands tearing open a steamed pork bao beside a glass of soy milk" width="1400" height="934"></div>
+</div></section>
+
+<section class="band" id="how"><div class="wrap">
+  <h2 class="script" data-i="how_t"></h2>
+  <div class="steps">
+    <div class="step"><div class="num">1</div><h3 data-i="s1_t"></h3><p data-i="s1_p"></p></div>
+    <div class="step"><div class="num">2</div><h3 data-i="s2_t"></h3><p data-i="s2_p"></p></div>
+    <div class="step"><div class="num">3</div><h3 data-i="s3_t"></h3><p data-i="s3_p"></p></div>
+  </div>
+</div></section>
+
+<section class="band menu" id="menu"><div class="wrap">
+  <h2 class="script" data-i="menu_t"></h2>
+  <div class="mgrid">
+    <div><p class="label" data-i="core_t"></p><div id="core"></div></div>
+    <div class="special" id="special"></div>
+  </div>
+</div></section>
+
+<section class="band" id="order"><div class="wrap">
+  <h2 class="script" data-i="order_t"></h2>
+  <p class="lead" data-i="order_p"></p>
+  <div class="ogrid">
+    <div class="panel"><div id="rows"></div></div>
+    <div class="panel sum" id="sum"></div>
+  </div>
+</div></section>
+
+<section class="band story" id="story"><div class="wrap">
+  <h2 class="script" data-i="story_t"></h2>
+  <div class="sgrid2">
+    <div class="photo"><img src="kitchen.jpg" alt="A student rolling bao dough in a small shared kitchen" width="1200" height="800"></div>
+    <div><p class="big" data-i="story_big"></p><div class="sitems">
+      <div class="sit"><img src="img/dumpling.png" alt="" loading="lazy"><div><h3 data-i="st1_t"></h3><p data-i="st1_p"></p></div></div>
+      <div class="sit"><img src="img/pastry.png" alt="" loading="lazy"><div><h3 data-i="st2_t"></h3><p data-i="st2_p"></p></div></div>
+      <div class="sit"><img src="img/soupcup.png" alt="" loading="lazy"><div><h3 data-i="st3_t"></h3><p data-i="st3_p"></p></div></div>
+    </div></div>
+  </div>
+</div></section>
+
+<section class="band" id="faq"><div class="wrap">
+  <h2 class="script" data-i="faq_t"></h2>
+  <div class="pgrid">
+    <dl class="where"><dt data-i="w1"></dt><dd data-i="w1v"></dd><dt data-i="w2"></dt><dd data-i="w2v"></dd><dt data-i="w3"></dt><dd data-i="w3v"></dd></dl>
+    <div id="faqs"></div>
+  </div>
+</div></section>
+
+<section class="band close"><div class="wrap">
+  <img src="bao-cream.svg" alt="" width="84" height="50">
+  <h2 data-i="close_t"></h2>
+  <a class="btn cream" href="#order" data-i="close_b"></a>
+</div></section>
+
+<div class="mbar" id="mbar" hidden></div>
+<button class="editbtn" id="edit-btn" hidden>Edit page</button>
+<div class="editbar" id="editbar" hidden>
+  <span class="hint"><b>Editing.</b> Click any text or price to change it. Switch EN/中文 to edit the Chinese text.</span>
+  <label>Step circles <input type="range" id="r-num" min="22" max="56" step="1"></label>
+  <label>Headings <input type="range" id="r-title" min="40" max="96" step="1"></label>
+  <label>Body text <input type="range" id="r-fs" min="14" max="19" step="1"></label>
+  <span id="e-stat" role="status"></span>
+  <span style="margin-left:auto;display:flex;gap:8px"><button class="btn ghost" id="e-cancel">Cancel</button><button class="btn cream" id="e-save">Save</button></span>
+</div>
+<footer class="band" style="padding-block:28px"><nav class="wrap" aria-label="Footer"><a href="#story" data-i="f_about"></a><a href="#contact" data-i="f_contact"></a><a href="#how" data-i="f_how"></a><a href="#faq" data-i="f_faq"></a><a href="#privacy" data-i="f_priv"></a></nav></footer>
+
+<script>
+{
+const T={
+nav_how:["How it works","怎么用"],nav_menu:["Menu","菜单"],nav_order:["Order","下单"],nav_story:["Our story","我们的故事"],nav_faq:["Pick-up and FAQ","取餐与问答"],
+cta_order:["Order breakfast","立即下单"],hero_how:["How it works","了解流程"],
+hero_t:["Taste home before your 9 a.m. class","九点上课前，先尝一口家乡味"],
+hero_p:["Real hometown breakfast, made by people from your hometown. Order the night before and pick it up warm on campus.","家乡人做的家乡早餐。前一晚下单，第二天在校园取热乎的。"],
+chip1:["Pick-up 7:30–10:00 · weekdays","取餐 7:30–10:00 · 工作日"],chip2:["Weekly plan 10% off","周套餐九折"],chip3:["New hometown dish every week","每周一道家乡限定"],
+how_t:["How it works","三步吃上家乡早餐"],
+s1_t:["Order ahead","提前下单"],s1_p:["Order the night before, or book the rest of the week in one go.","前一晚下单，或一次订好整周。"],
+s2_t:["Skip by 9 pm","晚九点前可跳过"],s2_p:["On a weekly plan? Skip tomorrow any time before 9 pm and you won't pay for it.","订了周套餐？晚上九点前跳过第二天，当天不收费。"],
+s3_t:["Pick up on campus","校园取餐"],s3_p:["Collect from one fixed spot at the Piazza, warm and ready before class.","在 Piazza 固定取餐点领取，上课前热乎乎拿走。"],
+menu_t:["The menu","菜单"],core_t:["Every day","每日常备"],
+sp_tag:["This week's hometown special","本周家乡限定"],
+sp_p:["Each week, students from a different part of China choose a breakfast from home. If it sells well, it joins the everyday menu.","每周由来自不同地方的同学挑选一道家乡早餐。卖得好，就加入每日菜单。"],
+next_t:["Coming up","即将上线"],
+order_t:["Try ordering","试试下单"],order_p:["Build your breakfast, pick your days and place a pretend order. This is a demo, so nothing is charged.","搭配早餐、选择取餐日，体验一次下单。这是演示，不会扣款。"],
+plan_once:["One-off order","单次订单"],plan_week:["Weekly plan · 10% off","周套餐 · 九折"],
+days_t:["Pick-up days","取餐日"],sum_t:["Your order","你的订单"],
+per:["Each breakfast","每份早餐"],ndays:["Days","天数"],disc:["Weekly plan −10%","周套餐优惠 −10%"],tot:["Total","合计"],perweek:[" / week"," / 周"],
+place:["Place order","确认下单"],review:["Review order","查看订单"],placed:["Order placed","已下单"],empty:["Add something to your tray first","先选点吃的吧"],noday:["Pick at least one day","至少选择一天"],
+done:["Order placed!","下单成功！"],showcode:["Show this code at the Piazza pick-up point, 7:30–10:00.","在 Piazza 取餐点出示取餐码，7:30–10:00。"],
+skiphint:["Tap a day to skip it (by 9 pm the night before).","点一下即可跳过某天（需在前一晚九点前）。"],change:["Change order","修改订单"],
+story_t:["Our story","我们的故事"],
+story_big:["Easy to find breakfast on campus. Hard to find one that tastes like home.","校园里早餐不难找，难找的是家的味道。"],
+st1_t:["Made by people from your hometown","家乡人做家乡菜"],st1_p:["Bao Morning is run by students who miss the same breakfasts you do, and every weekly dish is chosen by students from that region.","Bao Morning 由同样想念家乡早餐的学生创办，每周限定都由当地同学挑选。"],
+st2_t:["Cooked in partner kitchens","合作餐厅后厨现做"],st2_p:["Local Chinese restaurants are closed in the morning. We cook in their free kitchens, or they make the breakfasts they already do best, so they earn from an empty kitchen.","本地中餐馆早上不营业。我们借用空闲后厨，或请他们做最拿手的早餐，餐厅也多一份收入。"],
+st3_t:["Less waste","更少浪费"],st3_p:["Pre-orders tell us exactly how much to make, with a small walk-in stock for anyone who forgot to order.","按预订量制作，只留少量现场备货给忘记下单的同学。"],
+faq_t:["Pick-up and FAQ","取餐与常见问题"],
+w1:["Where","地点"],w1v:["The Piazza","Piazza 广场"],w2:["When","时间"],w2v:["Weekdays, 7:30–10:00 am","工作日 早上 7:30–10:00"],w3:["Order by","下单截止"],w3v:["9 pm the night before","前一晚 9 点"],
+close_t:["Ready to place your order?","准备好下单了吗？"],close_b:["Order now","立即下单"],
+f_about:["About us","关于我们"],f_contact:["Contact us","联系我们"],f_how:["How to order","如何下单"],f_faq:["FAQ","常见问题"],f_priv:["Privacy Policy","隐私政策"],
+foot:["Bao Morning · Hometown breakfast for Warwick students","Bao Morning · 华威学生的家乡早餐"],
+demo:["Student marketing project demo. Prices and pick-up details are examples.","学生市场营销课程演示，价格与取餐信息均为示例。"]};
+const D=[
+{id:"baozi",img:"img/baozi.png",h:"包子",p:2.5,n:["Pork baozi","猪肉包子"],d:["Soft steamed bun with a juicy pork filling","松软包子，猪肉馅多汁"]},
+{id:"shaomai",img:"img/shaomai.png",h:"烧卖",p:2.5,n:["Shaomai","烧卖"],d:["Open-top dumpling with pork and sticky rice","糯米猪肉烧卖"]},
+{id:"pancake",img:"img/pancake.png",h:"葱饼",p:1.8,n:["Scallion pancake","葱油饼"],d:["Flaky, golden and full of spring onion","层层酥脆，葱香四溢"]},
+{id:"mantou",img:"img/mantou.png",h:"馒头",p:1.2,n:["Mantou","馒头"],d:["Plain steamed bun, soft and filling","白面馒头，松软管饱"]},
+{id:"soy",img:"img/soymilk.png",h:"豆浆",p:1.5,n:["Fresh soy milk","现磨豆浆"],d:["Warm drink, lightly sweet or unsweetened","温热饮品，微甜或无糖"]},
+{id:"sp",img:"img/shengjian.png",h:"生煎",p:3.5,n:["Shengjian bao · Shanghai","生煎包 · 上海"],d:["Pan-fried pork buns with a crispy golden base","底部金黄焦脆的生煎包"]}];
+const NEXT=[["Century egg congee","皮蛋瘦肉粥","Guangzhou","广州","img/congee.png"],["Roast duck wrap","烤鸭卷","Beijing","北京","img/duckwrap.png"],["Wonton soup","鲜肉馄饨","Shanghai","上海","img/wonton.png"],["Hong Kong breakfast noodles","港式早餐面","Hong Kong","香港","img/noodles.png"],["Pan-fried dumplings","锅贴","Northern China","北方","img/guotie.png"]];
+const pic=(d,c)=>d.img?`<img class="pic ${c||""}" src="${d.img}" alt="${esc(dn(d))}" loading="lazy">`:`<div class="han ${c||""}">${d.h}</div>`;
+const FAQ=[
+[["Can I buy on the day?","当天可以买吗？"],["Yes, from the small walk-in stock at the pick-up point while it lasts. Ordering ahead guarantees your breakfast.","可以，取餐点有少量现场备货，售完即止。提前下单最稳妥。"]],
+[["How does the weekly plan work?","周套餐怎么用？"],["Choose your days once and get 10% off. Skip any day by 9 pm the night before and you aren't charged for it.","选好每周取餐日即享九折。前一晚九点前跳过的那天不收费。"]],
+[["Are there vegetarian options?","有素食吗？"],["Soy milk, youtiao and tea eggs are vegetarian, and every dish lists its ingredients in the app.","豆浆、油条、茶叶蛋都是素食，每道菜在 App 里都标明配料。"]],
+[["Can I suggest a dish from my hometown?","可以推荐家乡早餐吗？"],["Please do. Weekly specials are picked from student suggestions on WeChat and Xiaohongshu.","当然！每周限定就是从微信和小红书上的同学推荐里选出来的。"]],
+[["How do I pay?","怎么付款？"],["In the app when you order. Weekly plans are charged once a week, minus any days you skip.","下单时在 App 内付款。周套餐每周结算一次，跳过的天数自动扣除。"]]];
+const DAYS=[["Mon","周一"],["Tue","周二"],["Wed","周三"],["Thu","周四"],["Fri","周五"]];
+let L="en";try{L=localStorage.getItem("bm-lang")||"en"}catch(e){}
+const S={q:{baozi:1,shaomai:1,pancake:0,mantou:0,soy:1,sp:0},plan:"week",days:[0,1,2,3,4],done:false,skip:[],code:""};
+let O={text:{en:{},zh:{}},dish:{},style:{}},ED=false,ART=null,SNAP=null;
+const li=()=>L==="en"?0:1,t=k=>{const o=O.text[L];return o&&o[k]!=null?o[k]:T[k][li()]},gbp=v=>"£"+v.toFixed(2);
+const od=(d,f)=>{const o=O.dish[d.id];return o&&o[L]&&o[L][f]!=null?o[L][f]:null};
+const dn=d=>od(d,"n")??d.n[li()],dd=d=>od(d,"d")??d.d[li()],dp=d=>{const o=O.dish[d.id];return o&&typeof o.p==="number"?o.p:d.p};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+const te=k=>esc(t(k));
+function text(){document.documentElement.lang=L==="en"?"en":"zh";document.querySelectorAll("[data-i]").forEach(el=>{el.textContent=t(el.dataset.i)});$("l-en").setAttribute("aria-pressed",L==="en");$("l-zh").setAttribute("aria-pressed",L!=="en")}
+function menu(){
+  $("core").innerHTML=D.slice(0,5).map(d=>`<div class="dish">${pic(d)}<div><h3 data-e="${d.id}:n">${esc(dn(d))}</h3><p data-e="${d.id}:d">${esc(dd(d))}</p></div><div class="price" data-e="${d.id}:p">${gbp(dp(d))}</div></div>`).join("");
+  const s=D[5];
+  $("special").innerHTML=`<span class="tag" data-i="sp_tag">${te("sp_tag")}</span>${pic(s,"big")}<h3 style="font-size:24px" data-e="${s.id}:n">${esc(dn(s))}</h3><p><span data-e="${s.id}:d">${esc(dd(s))}</span> · <b data-e="${s.id}:p">${gbp(dp(s))}</b></p><p data-i="sp_p">${te("sp_p")}</p><p class="label" style="margin-top:16px" data-i="next_t">${te("next_t")}</p><ul class="next">${NEXT.map(n=>`<li><span class="nm"><img src="${n[4]}" alt="" loading="lazy">${esc(L==="en"?n[0]:n[1])}</span><span>${esc(L==="en"?n[2]:n[3])}</span></li>`).join("")}</ul>`;
+  $("faqs").innerHTML=FAQ.map((f,i)=>`<details${i===0?" open":""}><summary>${esc(f[0][li()])}</summary><p>${esc(f[1][li()])}</p></details>`).join("");
+}
+function calc(days){const per=D.reduce((a,d)=>a+dp(d)*S.q[d.id],0);const sub=per*days;const disc=S.plan==="week"?sub*.1:0;return{per,sub,disc,tot:sub-disc}}
+function order(){
+  $("rows").innerHTML=D.map(d=>`<div class="row">${pic(d)}<div><b>${esc(dn(d))}</b><small>${gbp(dp(d))}</small></div><div class="qty"><button data-m="${d.id}" aria-label="−">−</button><span>${S.q[d.id]}</span><button data-p="${d.id}" aria-label="+">+</button></div></div>`).join("");
+  if(S.done){
+    const live=S.days.filter(i=>!S.skip.includes(i));const c=calc(live.length);
+    $("sum").innerHTML=`<div class="ticket"><img class="logo-m" src="logo-maroon.svg" alt="Bao Morning"><h3>${te("done")}</h3><div class="code">${S.code}</div><p class="note">${te("showcode")}</p><div class="skips">${S.days.map(i=>`<button data-s="${i}" class="${S.skip.includes(i)?"off":""}">${DAYS[i][li()]}</button>`).join("")}</div><p class="note">${te("skiphint")}</p><p style="font-size:20px;font-weight:700;margin:10px 0 14px">${te("tot")}: ${gbp(c.tot)}${S.plan==="week"?te("perweek"):""}</p><button class="btn ghost" id="again">${te("change")}</button></div>`;
+    return;}
+  const c=calc(S.days.length),items=Object.values(S.q).reduce((a,b)=>a+b,0);
+  const warn=!items?te("empty"):!S.days.length?te("noday"):"";
+  $("sum").innerHTML=`<h3>${te("sum_t")}</h3><div class="seg" style="margin-top:12px"><button data-plan="once" aria-pressed="${S.plan==="once"}">${te("plan_once")}</button><button data-plan="week" aria-pressed="${S.plan==="week"}">${te("plan_week")}</button></div><p class="label">${te("days_t")}</p><div class="days">${DAYS.map((d,i)=>`<button data-d="${i}" aria-pressed="${S.days.includes(i)}">${d[li()]}</button>`).join("")}</div><dl><dt>${te("per")}</dt><dd>${gbp(c.per)}</dd><dt>${te("ndays")}</dt><dd>× ${S.days.length}</dd>${S.plan==="week"?`<dt>${te("disc")}</dt><dd>− ${gbp(c.disc)}</dd>`:""}<dt class="tot">${te("tot")}</dt><dd class="tot">${gbp(c.tot)}${S.plan==="week"?te("perweek"):""}</dd></dl>${warn?`<p class="note" role="status">${warn}</p>`:""}<button class="btn maroon" id="place" ${warn?"disabled style='opacity:.5;cursor:not-allowed'":""}>${te("place")}</button>`;
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;const ds=b.dataset;
+  if(b.id==="l-en"||b.id==="l-zh"){L=b.id==="l-en"?"en":"zh";try{localStorage.setItem("bm-lang",L)}catch(x){}render();return}
+  if(ds.p){S.q[ds.p]=Math.min(9,S.q[ds.p]+1)}else if(ds.m){S.q[ds.m]=Math.max(0,S.q[ds.m]-1)}
+  else if(ds.plan){S.plan=ds.plan}
+  else if(ds.d){const i=+ds.d;S.days=S.days.includes(i)?S.days.filter(x=>x!==i):[...S.days,i].sort()}
+  else if(ds.s){const i=+ds.s;S.skip=S.skip.includes(i)?S.skip.filter(x=>x!==i):[...S.skip,i]}
+  else if(b.id==="place"){S.done=true;S.skip=[];S.code="BM-"+String(1000+Math.floor(Math.random()*9000))}
+  else if(b.id==="again"){S.done=false}
+  else if(b.id==="to-sum"){$("sum").scrollIntoView({behavior:"smooth",block:"center"});return}
+  else return;
+  order();bar();
+});
+function bar(){
+  const el=$("mbar");
+  if(S.done){const live=S.days.filter(i=>!S.skip.includes(i));el.innerHTML=`<div><small>${te("placed")}</small><b>${S.code}</b></div><b>${gbp(calc(live.length).tot)}</b>`;return}
+  const c=calc(S.days.length);
+  el.innerHTML=`<div><small>${te("tot")}</small><b>${gbp(c.tot)}${S.plan==="week"?te("perweek"):""}</b></div><button class="btn cream" id="to-sum">${te("review")}</button>`;
+}
+let inOrder=false,inSum=false;
+const vis=()=>{$("mbar").hidden=!(inOrder&&!inSum)};
+try{
+  const io1=new IntersectionObserver(e=>{inOrder=e[0].isIntersecting;vis()},{rootMargin:"-30% 0px -30% 0px"});io1.observe($("order"));
+  const io2=new IntersectionObserver(e=>{inSum=e[0].isIntersecting;vis()},{threshold:.35});io2.observe($("sum"));
+}catch(x){}
+const hdr=document.querySelector("header");
+$("menu-btn").addEventListener("click",()=>{const o=hdr.classList.toggle("open");$("menu-btn").setAttribute("aria-expanded",o)});
+document.querySelectorAll(".links a").forEach(a=>a.addEventListener("click",()=>{hdr.classList.remove("open");$("menu-btn").setAttribute("aria-expanded","false")}));
+function applyStyle(){const st=O.style||{},r=document.documentElement.style;[["num",30],["title",68],["fs",16]].forEach(([k,v])=>{r.setProperty("--"+k,(st[k]??v)+"px");const inp=$("r-"+k);if(inp)inp.value=st[k]??v})}
+function editable(){document.querySelectorAll("[data-i],[data-e]").forEach(el=>{if(ED)el.setAttribute("contenteditable","true");else el.removeAttribute("contenteditable")})}
+function setEdit(on){ED=on;document.body.classList.toggle("editing",on);$("editbar").hidden=!on;$("edit-btn").hidden=on;$("e-stat").textContent="";editable()}
+document.addEventListener("input",e=>{
+  const el=e.target;if(!ED)return;
+  if(el.matches&&el.matches("input[type=range]")){(O.style||(O.style={}))[el.id.slice(2)]=+el.value;applyStyle();return}
+  const c=el.closest&&el.closest("[contenteditable=true]");if(!c)return;const v=c.textContent.trim();
+  if(c.dataset.i){(O.text[L]||(O.text[L]={}))[c.dataset.i]=v}
+  else if(c.dataset.e){const [id,f]=c.dataset.e.split(":");const o=O.dish[id]||(O.dish[id]={});if(f==="p"){const n=parseFloat(v.replace(/[^0-9.]/g,""));if(!isNaN(n))o.p=n}else{(o[L]||(o[L]={}))[f]=v}}
+});
+document.addEventListener("focusout",e=>{if(ED&&e.target.dataset&&e.target.dataset.e&&e.target.dataset.e.endsWith(":p")){order();bar();editable()}});
+document.addEventListener("click",e=>{if(ED&&e.target.closest("[contenteditable=true]")&&e.target.closest("a"))e.preventDefault()},true);
+$("edit-btn").addEventListener("click",()=>{SNAP=JSON.stringify(O);setEdit(true)});
+$("e-cancel").addEventListener("click",()=>{O=JSON.parse(SNAP);applyStyle();setEdit(false);render()});
+$("e-save").addEventListener("click",async()=>{
+  const st=$("e-stat");if(!ART){st.textContent="Saving isn't available in this view.";return}
+  st.textContent="Saving…";$("e-save").disabled=true;
+  try{await ART.publish({"content.json":{content:JSON.stringify(O),contentType:"application/json"}});setEdit(false);render();st.textContent=""}
+  catch(err){const c=err&&err.code;
+    st.textContent=c==="conflict"?"Someone saved a newer version, reloading it now.":c==="rate_limited"?"Saving too often. Wait a minute, then save again.":["not_writer","not_granted","capability_disabled","consent_required","not_declared","capability_removed"].includes(c)?"Saving isn't available in this view.":"Couldn't save. Try again.";}
+  finally{$("e-save").disabled=false}
+});
+function render(){text();menu();order();bar();editable()}
+render();applyStyle();
+fetch("content.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&typeof j==="object"){O={text:{en:{},zh:{},...(j.text||{})},dish:j.dish||{},style:j.style||{}};applyStyle();render()}}).catch(()=>{});
+}
+</script>
+
+</body>
+</html>
