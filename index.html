@@ -342,7 +342,7 @@ footer a{font-size:12px;letter-spacing:.14em;text-transform:uppercase}
 <section class="band" id="how"><div class="wrap">
   <div class="shead"><h2 class="script" data-i="how_t"></h2><p class="alt" data-alt="how_t"></p><p data-i="how_p"></p></div>
   <div class="bento">
-    <div class="card big"><div class="txt"><div class="num">1</div><h3 data-i="s1_t"></h3><p data-i="s1_p"></p></div><img src="img/baozi.png" alt=""></div>
+    <div class="card big"><div class="txt"><div class="num">1</div><h3 data-i="s1_t"></h3><p data-i="s1_p"></p></div><img src="img/baozi2.png" alt=""></div>
     <div class="card"><div class="num">2</div><h3 data-i="s2_t"></h3><p data-i="s2_p"></p></div>
     <div class="card"><div class="num">3</div><h3 data-i="s3_t"></h3><p data-i="s3_p"></p></div>
     <div class="card stat"><span class="lab" data-i="st_al"></span><b data-i="st_a"></b></div>
@@ -425,7 +425,7 @@ hero_sub:["good morning","早上好"],
 hero_t:["Taste home before your 9 a.m. class","九点上课前，先尝一口家乡味"],
 hero_p:["Real hometown breakfast, made by people from your hometown. Order the night before and pick it up warm on campus.","家乡人做的家乡早餐。前一晚下单，第二天在校园取热乎的。"],
 chip1:["Pick-up 7:30–10:00 · weekdays","取餐 7:30–10:00 · 工作日"],chip2:["Weekly plan 10% off","周套餐九折"],chip3:["New hometown dish every week","每周一道家乡限定"],
-pc_t:["Fresh from the steamer","刚出笼"],hm1l:["Pick-up","取餐"],hm1v:["7:30–10:00","7:30–10:00"],hm2l:["Weekly plan","周套餐"],hm2v:["10% off","九折"],pc_p:["Ready at the Piazza from 8:30 a.m.","8:30 起 Piazza 取餐"],
+pc_t:["Fresh from the steamer","刚出笼"],hm1l:["Pick-up","取餐"],hm1v:["7:30–10:00","7:30–10:00"],hm2l:["Weekly plan","周套餐"],hm2v:["10% off","九折"],pc_p:["Ready at the Piazza from 7:30 a.m.","7:30 起 Piazza 取餐"],
 most_t:["Most ordered","大家都在点"],added:["Added to your tray: ","已加入餐盘："],removed:["Removed from your tray: ","已从餐盘移除："],
 how_t:["How It Works","三步吃上家乡早餐"],how_p:["Three steps from your phone to a warm breakfast in your hands.","从手机下单到热乎早餐，只需三步。"],
 s1_t:["Order ahead","提前下单"],s1_p:["Order the night before, or book the rest of the week in one go.","前一晚下单，或一次订好整周。"],
@@ -436,8 +436,8 @@ circle_t:["Order now","立即下单"],go_t:["Ready for tomorrow morning?","明�
 sp_tag:["This week's hometown special","本周家乡限定"],
 sp_p:["Each week, students from a different part of China choose a breakfast from home. If it sells well, it joins the everyday menu.","每周由来自不同地方的同学挑选一道家乡早餐。卖得好，就加入每日菜单。"],
 sp_add:["Add to tray","加入餐盘"],next_t:["Coming up","即将上线"],
-menu_t:["The Menu","菜单"],menu_p:["Add dishes to your tray, pick your days and place your order.","选好早餐和取餐日，体验一次下单。这是演示，不会扣款。"],
-cat_all:["All","全部"],cat_steamed:["Steamed","蒸点"],cat_fried:["Fried","煎炸"],cat_drink:["Drinks","饮品"],cat_special:["Special","限定"],
+menu_t:["The Menu","菜单"],menu_p:["Add dishes to your tray, pick your days and place your order.","选好早餐和取餐日，即可下单。"],
+cat_all:["All","全部"],cat_everyday:["Every day","每日常备"],cat_special:["This week","本周限定"],
 each:["each","每份"],special:["Special","限定"],
 sum_t:["Your Order","你的订单"],items:[" items"," 件"],tray_empty:["Your tray is empty. Tap + on any dish.","还没选餐，点任意菜品的 + 吧。"],
 plan_once:["One-off order","单次订单"],plan_week:["Weekly plan · 10% off","周套餐 · 九折"],
@@ -457,25 +457,23 @@ close_t:["Ready to place your order?","准备好下单了吗？"],close_b:["Orde
 f_about:["About us","关于我们"],f_contact:["Contact us","联系我们"],f_how:["How to order","如何下单"],f_faq:["FAQ","常见问题"],f_priv:["Privacy Policy","隐私政策"],
 tab_home:["Home","首页"],tab_menu:["Menu","菜单"],tab_order:["Order","订单"],tab_story:["Story","故事"],tab_faq:["FAQ","问答"]};
 const D=[
-{id:"baozi",cat:"steamed",img:"img/baozi.png",p:2.5,n:["Pork baozi","猪肉包子"],d:["Soft steamed bun with a juicy pork filling","松软包子，猪肉馅多汁"]},
-{id:"shaomai",cat:"steamed",img:"img/shaomai.png",p:2.5,n:["Shaomai","烧卖"],d:["Open-top dumpling with pork and sticky rice","糯米猪肉烧卖"]},
-{id:"mantou",cat:"steamed",img:"img/mantou.png",p:1.2,n:["Mantou","馒头"],d:["Plain steamed bun, soft and filling","白面馒头，松软管饱"]},
-{id:"pancake",cat:"fried",img:"img/pancake.png",p:1.8,n:["Scallion pancake","葱油饼"],d:["Flaky, golden and full of spring onion","层层酥脆，葱香四溢"]},
-{id:"youtiao",cat:"fried",img:"img/youtiao.png",p:1.8,n:["Youtiao","油条"],d:["Golden fried dough sticks, best dipped in soy milk","金黄酥脆，蘸豆浆最香"]},
-{id:"soy",cat:"drink",img:"img/soymilk.png",p:1.5,n:["Fresh soy milk","现磨豆浆"],d:["Warm drink, lightly sweet or unsweetened","温热饮品，微甜或无糖"]},
+{id:"baozi",cat:"everyday",img:"img/baozi2.png",p:2.5,n:["Pork baozi","猪肉包子"],d:["Soft steamed bun with a juicy pork filling","松软包子，猪肉馅多汁"]},
+{id:"soy",cat:"everyday",img:"img/soymilk.png",p:1.5,n:["Fresh soy milk","现磨豆浆"],d:["Warm drink, lightly sweet or unsweetened","温热饮品，微甜或无糖"]},
+{id:"youtiao",cat:"everyday",img:"img/youtiao.png",p:1.8,n:["Youtiao","油条"],d:["Golden fried dough sticks, best dipped in soy milk","金黄酥脆，蘸豆浆最香"]},
+{id:"teaegg",cat:"everyday",img:"img/teaegg.png",p:1.2,n:["Tea eggs","茶叶蛋"],d:["Slow-simmered in tea and spices","茶香卤蛋，慢火入味"]},
 {id:"sp",cat:"special",img:"img/shengjian.png",p:3.5,r:["Shanghai","上海"],n:["Shengjian bao","生煎包"],d:["Pan-fried pork buns with a crispy golden base","底部金黄焦脆的生煎包"]}];
-const CATS=["all","steamed","fried","drink","special"];
-const MOST=["baozi","soy","youtiao","shaomai"];
+const CATS=["all","everyday","special"];
+const MOST=["baozi","soy","youtiao","teaegg"];
 const NEXT=[["Century egg congee","皮蛋瘦肉粥","Guangzhou","广州","img/congee.png"],["Wonton soup","鲜肉馄饨","Shanghai","上海","img/wonton.png"],["Hong Kong breakfast noodles","港式早餐面","Hong Kong","香港","img/noodles.png"],["Pan-fried dumplings","锅贴","Northern China","北方","img/guotie.png"]];
 const FAQ=[
 [["Can I buy on the day?","当天可以买吗？"],["Yes, from the small walk-in stock at the pick-up point while it lasts. Ordering ahead guarantees your breakfast.","可以，取餐点有少量现场备货，售完即止。提前下单最稳妥。"]],
 [["How does the weekly plan work?","周套餐怎么用？"],["Choose your days once and get 10% off. Skip any day by 9 pm the night before and you aren't charged for it.","选好每周取餐日即享九折。前一晚九点前跳过的那天不收费。"]],
-[["Are there vegetarian options?","有素食吗？"],["Soy milk, youtiao, mantou and scallion pancakes are vegetarian, and every dish lists its ingredients in the app.","豆浆、油条、馒头和葱油饼都是素食，每道菜在 App 里都标明配料。"]],
+[["Are there vegetarian options?","有素食吗？"],["Soy milk, youtiao and tea eggs are vegetarian, and every dish lists its ingredients in the app.","豆浆、油条和茶叶蛋都是素食，每道菜在 App 里都标明配料。"]],
 [["Can I suggest a dish from my hometown?","可以推荐家乡早餐吗？"],["Please do. Weekly specials are picked from student suggestions on WeChat and Xiaohongshu.","当然！每周限定就是从微信和小红书上的同学推荐里选出来的。"]],
 [["How do I pay?","怎么付款？"],["In the app when you order. Weekly plans are charged once a week, minus any days you skip.","下单时在 App 内付款。周套餐每周结算一次，跳过的天数自动扣除。"]]];
 const DAYS=[["Mon","周一"],["Tue","周二"],["Wed","周三"],["Thu","周四"],["Fri","周五"]];
 let L="en";try{L=localStorage.getItem("bm-lang")||"en"}catch(e){}
-const S={q:{baozi:1,shaomai:0,mantou:0,pancake:0,youtiao:1,soy:1,sp:0},cat:"all",plan:"week",days:[0,1,2,3,4],done:false,skip:[],code:""};
+const S={q:{baozi:1,soy:1,youtiao:1,teaegg:0,sp:0},cat:"all",plan:"week",days:[0,1,2,3,4],done:false,skip:[],code:""};
 let O={text:{en:{},zh:{}},dish:{},style:{}},ED=false,ART=null,SNAP=null;
 const li=()=>L==="en"?0:1,t=k=>{const o=O.text[L];return o&&o[k]!=null?o[k]:T[k][li()]},gbp=v=>"£"+v.toFixed(2);
 const od=(d,f)=>{const o=O.dish[d.id];return o&&o[L]&&o[L][f]!=null?o[L][f]:null};
